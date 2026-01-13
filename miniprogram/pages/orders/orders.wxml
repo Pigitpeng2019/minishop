@@ -1,0 +1,36 @@
+<!-- 订单列表 -->
+<view class="orders-container">
+  <!-- 加载中 -->
+  <view class="loading-container" wx:if="{{loading}}">
+    <text>加载中...</text>
+  </view>
+
+  <!-- 订单列表 -->
+  <block wx:elif="{{orders.length > 0}}">
+    <view class="order-card" wx:for="{{orders}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <view class="order-header">
+        <text class="order-no">订单号: {{item.order_no}}</text>
+        <text class="order-status">{{item.statusText}}</text>
+      </view>
+      <view class="order-items">
+        <view class="order-item" wx:for="{{item.items}}" wx:for-item="product" wx:key="id">
+          <image class="item-image" src="{{product.cover_image}}" mode="aspectFill"></image>
+          <view class="item-info">
+            <text class="item-title">{{product.product_title}}</text>
+            <text class="item-spec">{{product.sku_info}}</text>
+          </view>
+          <view class="item-price">¥{{product.price}} x{{product.quantity}}</view>
+        </view>
+      </view>
+      <view class="order-footer">
+        <text class="order-total">实付: ¥{{item.pay_amount}}</text>
+      </view>
+    </view>
+  </block>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:else>
+    <text class="empty-icon">📦</text>
+    <text class="empty-text">暂无订单</text>
+  </view>
+</view>

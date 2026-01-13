@@ -1,0 +1,73 @@
+<!-- 个人中心 -->
+<view class="mine-container">
+  <!-- 用户信息 -->
+  <view class="user-section" bindtap="handleUserInfo">
+    <image class="user-avatar" src="{{userInfo.avatar || '/images/default-avatar.png'}}" mode="aspectFill"></image>
+    <view class="user-info">
+      <view class="user-name" wx:if="{{userInfo.id}}">{{userInfo.nickname || '未设置昵称'}}</view>
+      <view class="user-name" wx:else>点击登录</view>
+      <view class="user-points" wx:if="{{userInfo.id}}">积分: {{userInfo.points || 0}}</view>
+      <view class="user-tips" wx:else>点击登录体验更多功能</view>
+    </view>
+  </view>
+
+  <!-- 订单状态 -->
+  <view class="order-section" wx:if="{{userInfo.id}}">
+    <view class="order-header">
+      <text class="order-title">我的订单</text>
+      <text class="order-more" bindtap="goOrders">查看全部 ></text>
+    </view>
+    <view class="order-status">
+      <view class="status-item" bindtap="goOrders" data-status="0">
+        <icon type="info" size="24"></icon>
+        <text>待付款</text>
+      </view>
+      <view class="status-item" bindtap="goOrders" data-status="1">
+        <icon type="waiting" size="24"></icon>
+        <text>待发货</text>
+      </view>
+      <view class="status-item" bindtap="goOrders" data-status="2">
+        <icon type="success" size="24"></icon>
+        <text>待收货</text>
+      </view>
+      <view class="status-item" bindtap="goOrders" data-status="5">
+        <icon type="warn" size="24"></icon>
+        <text>售后</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 功能列表 -->
+  <view class="menu-section">
+    <view class="menu-item" bindtap="goProfile" wx:if="{{userInfo.id}}">
+      <icon type="success" size="18"></icon>
+      <text>个人信息</text>
+      <icon type="info" size="14" color="#999"></icon>
+    </view>
+    <view class="menu-item" bindtap="goChangePassword" wx:if="{{userInfo.id}}">
+      <icon type="warn" size="18"></icon>
+      <text>修改密码</text>
+      <icon type="info" size="14" color="#999"></icon>
+    </view>
+    <view class="menu-item" bindtap="goAddress" wx:if="{{userInfo.id}}">
+      <icon type="info" size="18"></icon>
+      <text>收货地址</text>
+      <icon type="info" size="14" color="#999"></icon>
+    </view>
+    <view class="menu-item" bindtap="goCoupons" wx:if="{{userInfo.id}}">
+      <icon type="warn" size="18"></icon>
+      <text>我的优惠券</text>
+      <icon type="info" size="14" color="#999"></icon>
+    </view>
+    <view class="menu-item" bindtap="goOrders" wx:if="{{userInfo.id}}">
+      <icon type="success" size="18"></icon>
+      <text>全部订单</text>
+      <icon type="info" size="14" color="#999"></icon>
+    </view>
+  </view>
+
+  <!-- 退出登录按钮 -->
+  <view class="logout-section" wx:if="{{userInfo.id}}">
+    <button class="logout-btn" bindtap="handleLogout">退出登录</button>
+  </view>
+</view>

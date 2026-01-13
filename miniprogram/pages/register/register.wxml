@@ -1,0 +1,93 @@
+<view class="register-container">
+  <view class="register-header">
+    <text class="title">新用户注册</text>
+    <text class="subtitle">填写信息创建您的账号</text>
+  </view>
+
+  <view class="form-container">
+    <view class="form-item">
+      <view class="icon">👤</view>
+      <input
+        class="input"
+        type="text"
+        placeholder="请输入用户名（3-20位字母、数字或下划线）"
+        value="{{username}}"
+        bindinput="onUsernameInput"
+        maxlength="20"
+      />
+    </view>
+
+    <view class="form-item">
+      <view class="icon">🏷️</view>
+      <input
+        class="input"
+        type="text"
+        placeholder="请输入昵称（选填）"
+        value="{{nickname}}"
+        bindinput="onNicknameInput"
+        maxlength="50"
+      />
+    </view>
+
+    <view class="form-item">
+      <view class="icon">📱</view>
+      <input
+        class="input"
+        type="number"
+        placeholder="请输入手机号（选填）"
+        value="{{phone}}"
+        bindinput="onPhoneInput"
+        maxlength="11"
+      />
+    </view>
+
+    <view class="form-item">
+      <view class="icon">🔒</view>
+      <input
+        class="input"
+        password="{{!showPassword}}"
+        placeholder="请输入密码（至少6位）"
+        value="{{password}}"
+        bindinput="onPasswordInput"
+        maxlength="20"
+      />
+      <view class="password-toggle" bindtap="togglePassword">
+        <text class="eye-icon">{{showPassword ? '👁' : '🙈'}}</text>
+      </view>
+    </view>
+
+    <view class="form-item">
+      <view class="icon">🔐</view>
+      <input
+        class="input"
+        password="{{!showConfirmPassword}}"
+        placeholder="请再次输入密码"
+        value="{{confirmPassword}}"
+        bindinput="onConfirmPasswordInput"
+        maxlength="20"
+      />
+      <view class="password-toggle" bindtap="toggleConfirmPassword">
+        <text class="eye-icon">{{showConfirmPassword ? '👁' : '🙈'}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="submit-container">
+    <button class="submit-btn" bindtap="onSubmit" disabled="{{loading}}">
+      {{loading ? '注册中...' : '注册'}}
+    </button>
+  </view>
+
+  <view class="login-link">
+    <text>已有账号？</text>
+    <text class="link" bindtap="goToLogin">立即登录</text>
+  </view>
+
+  <view class="tips">
+    <text class="tip-title">注册须知：</text>
+    <text class="tip-item">• 用户名必须是3-20位字母、数字或下划线</text>
+    <text class="tip-item">• 密码长度至少为6位</text>
+    <text class="tip-item">• 昵称和手机号为选填项</text>
+    <text class="tip-item">• 注册成功后自动登录</text>
+  </view>
+</view>

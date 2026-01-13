@@ -1,0 +1,109 @@
+<!--pages/checkout/checkout.wxml-->
+<!-- 加载状态 -->
+<view class="loading-container" wx:if="{{loading}}">
+  <text class="loading-text">加载中...</text>
+</view>
+
+<view class="container" wx:else>
+  <!-- 收货地址 -->
+  <view class="address-card" bindtap="selectAddress">
+    <block wx:if="{{address}}">
+      <view class="address-info">
+        <view class="receiver">
+          <text class="name">{{address.receiver}}</text>
+          <text class="phone">{{address.phone}}</text>
+        </view>
+        <view class="detail">
+          {{address.province}}{{address.city}}{{address.district}}{{address.address}}
+        </view>
+      </view>
+      <view class="arrow">></view>
+    </block>
+    <block wx:else>
+      <view class="no-address">
+        <text class="icon">📍</text>
+        <text>请选择收货地址</text>
+      </view>
+    </block>
+  </view>
+
+  <!-- 商品列表 -->
+  <view class="goods-card" wx:if="{{items.length > 0}}">
+    <view class="card-title">商品清单</view>
+    <view class="goods-list">
+      <view class="goods-item" wx:for="{{items}}" wx:key="id">
+        <image class="goods-image" src="{{item.cover_image}}" mode="aspectFill"></image>
+        <view class="goods-info">
+          <view class="goods-title">{{item.title}}</view>
+          <view class="goods-spec">{{item.color}} / {{item.size}}</view>
+          <view class="goods-bottom">
+            <text class="price">¥{{item.price}}</text>
+            <text class="quantity">x{{item.quantity}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:else>
+    <text class="empty-icon">🛒</text>
+    <text class="empty-text">购物车是空的</text>
+  </view>
+
+  <block wx:if="{{items.length > 0}}">
+    <!-- 优惠券 -->
+    <view class="coupon-card" bindtap="selectCoupon">
+      <view class="coupon-left">
+        <text class="icon">🎫</text>
+        <text class="label">优惠券</text>
+      </view>
+      <view class="coupon-right">
+        <block wx:if="{{selectedCoupon}}">
+          <text class="coupon-name">{{selectedCoupon.name}}</text>
+          <text class="cancel-btn" catchtap="cancelCoupon">取消</text>
+        </block>
+        <block wx:else>
+          <text class="coupon-count">{{availableCoupons.length}}张可用</text>
+        </block>
+      </view>
+    </view>
+
+    <!-- 备注 -->
+    <view class="remark-card">
+      <view class="remark-title">订单备注</view>
+      <textarea
+        class="remark-input"
+        placeholder="选填，对本次订单的说明"
+        value="{{remark}}"
+        bindinput="onRemarkInput"
+        maxlength="200"
+      ></textarea>
+    </view>
+
+    <!-- 金额明细 -->
+    <view class="amount-card">
+      <view class="amount-row">
+        <text class="label">商品总额</text>
+        <text class="value">¥{{totalAmount}}</text>
+      </view>
+      <view class="amount-row" wx:if="{{discountAmount > 0}}">
+        <text class="label">优惠券抵扣</text>
+        <text class="value discount">-¥{{discountAmount}}</text>
+      </view>
+      <view class="amount-row total">
+        <text class="label">应付金额</text>
+        <text class="value">¥{{payAmount}}</text>
+      </view>
+    </view>
+
+    <!-- 底部操作栏 -->
+    <view class="footer">
+      <view class="amount-info">
+        <text class="text">合计：</text>
+        <text class="amount">¥{{payAmount}}</text>
+      </view>
+      <view class="submit-btn" bindtap="submitOrder">提交订单</view>
+    </view>
+  </block>
+</view>

@@ -1,0 +1,81 @@
+<!--商品详情页-->
+<!-- 加载中 -->
+<view class="loading-container" wx:if="{{loading}}">
+  <text class="loading-text">加载中...</text>
+</view>
+
+<block wx:elif="{{product.id}}">
+  <view class="product-container">
+    <!-- 商品图片 -->
+    <swiper class="product-swiper" indicator-dots>
+      <swiper-item>
+        <image class="product-cover" src="{{product.cover_image}}" mode="aspectFill"></image>
+      </swiper-item>
+    </swiper>
+
+    <!-- 商品信息 -->
+    <view class="product-detail">
+      <view class="product-price">
+        <text class="price-symbol">¥</text>
+        <text class="price-value">{{selectedSku.price || product.min_price}}</text>
+        <text class="product-sales">已售 {{product.sales}}</text>
+      </view>
+      <view class="product-title">{{product.title}}</view>
+      <view class="product-subtitle">{{product.subtitle}}</view>
+
+      <!-- 规格选择 -->
+      <view class="sku-section" wx:if="{{skus.length > 0}}">
+        <view class="sku-title">规格</view>
+        <view class="sku-list">
+          <view class="sku-item {{selectedSku.id === item.id ? 'active' : ''}}"
+                wx:for="{{skus}}" wx:key="id"
+                bindtap="selectSku" data-sku="{{item}}">
+            <text class="sku-name">{{item.color}}</text>
+            <text class="sku-size" wx:if="{{item.size}}">{{item.size}}</text>
+            <text class="sku-price">¥{{item.price}}</text>
+          </view>
+        </view>
+      </view>
+
+      <!-- 数量选择 -->
+      <view class="quantity-section">
+        <view class="quantity-title">数量</view>
+        <view class="quantity-control">
+          <view class="quantity-btn" bindtap="decreaseQuantity">-</view>
+          <view class="quantity-value">{{quantity}}</view>
+          <view class="quantity-btn" bindtap="increaseQuantity">+</view>
+        </view>
+      </view>
+
+      <!-- 商品描述 -->
+      <view class="description-section">
+        <view class="section-title">商品详情</view>
+        <view class="description-content">{{product.description}}</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部操作栏 -->
+  <view class="bottom-bar">
+    <view class="bar-left">
+      <view class="bar-item" bindtap="toggleFavorite">
+        <text class="bar-item-icon">{{isFavorite ? '❤️' : '🤍'}}</text>
+        <text class="bar-item-text">收藏</text>
+      </view>
+      <view class="bar-item" bindtap="goCart">
+        <text class="bar-item-icon">🛒</text>
+        <text class="bar-item-text">购物车</text>
+      </view>
+    </view>
+    <view class="bar-right">
+      <view class="btn btn-outline" bindtap="addToCart">加入购物车</view>
+      <view class="btn" bindtap="buyNow">立即购买</view>
+    </view>
+  </view>
+</block>
+
+<!-- 空状态 -->
+<view class="empty-state" wx:else>
+  <text class="empty-icon">📦</text>
+  <text class="empty-text">商品不存在</text>
+</view>

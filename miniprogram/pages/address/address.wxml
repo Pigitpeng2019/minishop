@@ -1,0 +1,56 @@
+<!--pages/address/address.wxml-->
+<view class="container">
+  <!-- 加载中 -->
+  <view class="loading-container" wx:if="{{loading}}">
+    <text>加载中...</text>
+  </view>
+
+  <!-- 地址列表 -->
+  <view class="address-list" wx:else>
+    <block wx:if="{{addresses.length > 0}}">
+      <view
+        class="address-item {{currentId === item.id ? 'selected' : ''}}"
+        wx:for="{{addresses}}"
+        wx:key="id"
+        data-id="{{item.id}}"
+        bindtap="selectAddress"
+      >
+        <view class="address-content">
+          <view class="receiver-info">
+            <text class="name">{{item.receiver}}</text>
+            <text class="phone">{{item.phone}}</text>
+            <text class="default-tag" wx:if="{{item.is_default}}">默认</text>
+          </view>
+          <view class="address-detail">
+            {{item.province}}{{item.city}}{{item.district}}{{item.address}}
+          </view>
+        </view>
+
+        <view class="address-actions">
+          <view class="action-btn" catchtap="setDefault" data-id="{{item.id}}" wx:if="{{!item.is_default}}">
+            设为默认
+          </view>
+          <view class="action-divider" wx:if="{{!item.is_default}}"></view>
+          <view class="action-btn" catchtap="editAddress" data-id="{{item.id}}">编辑</view>
+          <view class="action-divider"></view>
+          <view class="action-btn delete" catchtap="deleteAddress" data-id="{{item.id}}">删除</view>
+        </view>
+      </view>
+    </block>
+
+    <block wx:else>
+      <view class="empty">
+        <text class="icon">📍</text>
+        <text>暂无收货地址</text>
+      </view>
+    </block>
+  </view>
+
+  <!-- 底部添加按钮 -->
+  <view class="footer">
+    <view class="add-btn" bindtap="addAddress">
+      <text class="icon">+</text>
+      <text>新增地址</text>
+    </view>
+  </view>
+</view>

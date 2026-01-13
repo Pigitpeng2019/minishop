@@ -1,0 +1,98 @@
+<!--pages/search/search.wxml-->
+<view class="container">
+  <!-- 搜索栏 -->
+  <view class="search-bar">
+    <view class="search-input">
+      <text class="icon">🔍</text>
+      <input
+        class="input"
+        placeholder="搜索商品"
+        value="{{keyword}}"
+        bindinput="onInput"
+        bindconfirm="onConfirm"
+        focus
+      />
+    </view>
+    <view class="cancel-btn" bindtap="onConfirm">搜索</view>
+  </view>
+
+  <!-- 搜索结果 -->
+  <block wx:if="{{hasResult}}">
+    <view class="result-header">
+      <text class="keyword">"{{keyword}}"</text>
+      <text class="count">共找到 {{products.length}} 件商品</text>
+    </view>
+
+    <view class="product-list">
+      <view
+        class="product-item"
+        wx:for="{{products}}"
+        wx:key="id"
+        data-id="{{item.id}}"
+        bindtap="toProduct"
+      >
+        <image class="product-image" src="{{item.cover_image}}" mode="aspectFill"></image>
+        <view class="product-info">
+          <view class="product-title">{{item.title}}</view>
+          <view class="product-subtitle" wx:if="{{item.subtitle}}">{{item.subtitle}}</view>
+          <view class="product-bottom">
+            <view class="price-row">
+              <text class="price">¥{{item.min_price}}</text>
+              <text class="sales">已售 {{item.sales || 0}}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <view class="no-more" wx:if="{{!hasMore && products.length > 0}}">没有更多了</view>
+    <view class="empty-result" wx:if="{{products.length === 0}}">
+      <text class="icon">📦</text>
+      <text>未找到相关商品</text>
+      <text class="tip">换个关键词试试吧</text>
+    </view>
+  </block>
+
+  <!-- 默认状态（显示热门和历史） -->
+  <block wx:else>
+    <!-- 热门搜索 -->
+    <view class="hot-keywords">
+      <view class="section-title">热门搜索</view>
+      <view class="keywords-list">
+        <view
+          class="keyword-item"
+          wx:for="{{hotKeywords}}"
+          wx:key="*this"
+          data-keyword="{{item}}"
+          bindtap="onHotKeywordTap"
+        >
+          {{item}}
+        </view>
+      </view>
+    </view>
+
+    <!-- 搜索历史 -->
+    <view class="search-history" wx:if="{{history.length > 0}}">
+      <view class="section-header">
+        <text class="section-title">搜索历史</text>
+        <text class="clear-btn" bindtap="clearHistory">清空</text>
+      </view>
+      <view class="keywords-list">
+        <view
+          class="keyword-item"
+          wx:for="{{history}}"
+          wx:key="*this"
+          data-keyword="{{item}}"
+          bindtap="onHistoryTap"
+        >
+          {{item}}
+        </view>
+      </view>
+    </view>
+  </block>
+
+  <!-- 加载中 -->
+  <view class="loading" wx:if="{{loading}}">
+    <text>加载中...</text>
+  </view>
+</view>

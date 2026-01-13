@@ -1,0 +1,48 @@
+<!--购物车页面-->
+<!-- 加载中 -->
+<view class="loading-container" wx:if="{{loading}}">
+  <text>加载中...</text>
+</view>
+
+<!-- 购物车列表 -->
+<view class="cart-container" wx:elif="{{cartItems.length > 0}}">
+  <!-- 购物车列表 -->
+  <scroll-view scroll-y class="cart-list">
+    <view class="cart-item" wx:for="{{cartItems}}" wx:key="cart_id">
+      <checkbox class="cart-checkbox" checked="{{item.selected}}" bindtap="toggleSelect" data-id="{{item.cart_id}}"></checkbox>
+      <image class="cart-image" src="{{item.cover_image}}" mode="aspectFill"></image>
+      <view class="cart-info">
+        <view class="cart-title">{{item.title}}</view>
+        <view class="cart-spec">{{item.color}} {{item.size}}</view>
+        <view class="cart-bottom">
+          <view class="cart-price">¥{{item.price}}</view>
+          <view class="cart-quantity">
+            <view class="quantity-btn" bindtap="updateQuantity" data-id="{{item.cart_id}}" data-delta="-1">-</view>
+            <view class="quantity-value">{{item.quantity}}</view>
+            <view class="quantity-btn" bindtap="updateQuantity" data-id="{{item.cart_id}}" data-delta="1">+</view>
+          </view>
+        </view>
+      </view>
+      <view class="cart-delete" bindtap="deleteItem" data-id="{{item.cart_id}}">
+        <icon type="clear" size="20" color="#999"></icon>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 底部结算栏 -->
+  <view class="cart-bottom-bar">
+    <checkbox class="select-all" checked="{{isAllSelected}}" bindtap="toggleAllSelect">全选</checkbox>
+    <view class="cart-total">
+      <text class="total-label">合计:</text>
+      <text class="total-price">¥{{totalPrice}}</text>
+    </view>
+    <view class="checkout-btn" bindtap="checkout">结算({{selectedCount}})</view>
+  </view>
+</view>
+
+<!-- 空购物车 -->
+<view class="empty-cart" wx:else>
+  <image class="empty-image" src="{{emptyCartSrc}}" mode="aspectFit"></image>
+  <view class="empty-text">购物车还是空的</view>
+  <view class="empty-btn" bindtap="goHome">去逛逛</view>
+</view>

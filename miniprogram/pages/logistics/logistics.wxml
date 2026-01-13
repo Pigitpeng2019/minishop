@@ -1,0 +1,45 @@
+<!--pages/logistics/logistics.wxml-->
+<!-- 加载状态 -->
+<view class="loading-container" wx:if="{{loading}}">
+  <text class="loading-text">加载中...</text>
+</view>
+
+<view class="container" wx:else>
+  <view class="header">
+    <view class="status-info">
+      <view class="status-text">{{statusText}}</view>
+      <view class="status-desc">{{statusDesc}}</view>
+    </view>
+  </view>
+
+  <view class="company-card" wx:if="{{shipping}}">
+    <view class="company-info">
+      <view class="company-name">{{shipping.company || '暂无物流信息'}}</view>
+      <view class="tracking-number" wx:if="{{shipping.tracking_number}}">
+        <text>物流单号：</text>
+        <text>{{shipping.tracking_number}}</text>
+        <text class="copy" bindtap="copyTrackingNumber">复制</text>
+      </view>
+      <view class="shipping-time" wx:if="{{shipping.shipping_time}}">
+        发货时间：{{shipping.shipping_time}}
+      </view>
+    </view>
+  </view>
+
+  <view class="timeline-card">
+    <view class="timeline-title">物流轨迹</view>
+    <view class="timeline" wx:if="{{timeline && timeline.length > 0}}">
+      <view class="timeline-item {{index === 0 ? 'active' : ''}}" wx:for="{{timeline}}" wx:key="index">
+        <view class="timeline-dot"></view>
+        <view class="timeline-content">
+          <view class="timeline-status">{{item.status}}</view>
+          <view class="timeline-time">{{item.time}}</view>
+        </view>
+      </view>
+    </view>
+    <view class="empty-timeline" wx:else>
+      <view class="empty-icon">📦</view>
+      <view class="empty-text">暂无物流信息</view>
+    </view>
+  </view>
+</view>

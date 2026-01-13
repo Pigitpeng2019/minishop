@@ -1,0 +1,93 @@
+<!--pages/coupons/coupons.wxml-->
+<view class="container">
+  <!-- 标签页 -->
+  <view class="tabs">
+    <view
+      class="tab-item {{activeTab === index ? 'active' : ''}}"
+      wx:for="{{tabs}}"
+      wx:key="index"
+      data-index="{{index}}"
+      bindtap="switchTab"
+    >
+      {{item}}
+    </view>
+  </view>
+
+  <!-- 加载状态 -->
+  <view class="loading-container" wx:if="{{loading}}">
+    <text class="loading-text">加载中...</text>
+  </view>
+
+  <block wx:else>
+    <!-- 我的优惠券 -->
+    <block wx:if="{{activeTab === 0}}">
+      <view class="coupon-list" wx:if="{{myCoupons.length > 0}}">
+        <view
+          class="coupon-item {{getCouponStatusClass(item.status, item.start_time, item.end_time)}}"
+          wx:for="{{myCoupons}}"
+          wx:key="id"
+        >
+          <view class="coupon-left">
+            <view class="amount">
+              <text class="symbol">¥</text>
+              <text class="number">{{item.discount_amount}}</text>
+            </view>
+            <view class="condition">
+              {{item.type === 0 ? '满' + item.min_amount + '可用' : '无门槛'}}
+            </view>
+          </view>
+          <view class="coupon-right">
+            <view class="name">{{item.name}}</view>
+            <view class="time">{{item.start_time}} 至 {{item.end_time}}</view>
+            <view class="status">
+              {{getCouponStatusText(item.status, item.start_time, item.end_time)}}
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="empty" wx:else>
+        <text class="icon">🎫</text>
+        <text>暂无优惠券</text>
+        <text class="tip">快去领券中心看看吧</text>
+      </view>
+    </block>
+
+    <!-- 领券中心 -->
+    <block wx:if="{{activeTab === 1}}">
+      <view class="coupon-list" wx:if="{{availableCoupons.length > 0}}">
+        <view
+          class="coupon-item available"
+          wx:for="{{availableCoupons}}"
+          wx:key="id"
+        >
+          <view class="coupon-left">
+            <view class="amount">
+              <text class="symbol">¥</text>
+              <text class="number">{{item.discount_amount}}</text>
+            </view>
+            <view class="condition">
+              {{item.type === 0 ? '满' + item.min_amount + '可用' : '无门槛'}}
+            </view>
+          </view>
+          <view class="coupon-right">
+            <view class="name">{{item.name}}</view>
+            <view class="time">{{item.start_time}} 至 {{item.end_time}}</view>
+            <view class="progress">
+              已领 {{item.used_count}} / {{item.total_count}}
+            </view>
+            <view class="action" data-id="{{item.id}}" bindtap="claimCoupon">
+              {{item.used_count >= item.total_count ? '已领完' : '立即领取'}}
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="empty" wx:else>
+        <text class="icon">🎫</text>
+        <text>暂无可用优惠券</text>
+        <text class="tip">敬请期待</text>
+      </view>
+    </block>
+  </block>
+</view>

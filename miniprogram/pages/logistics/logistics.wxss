@@ -1,0 +1,158 @@
+/* pages/logistics/logistics.wxss */
+.container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40rpx 30rpx;
+  color: white;
+}
+
+.status-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10rpx;
+}
+
+.status-text {
+  font-size: 36rpx;
+  font-weight: bold;
+}
+
+.status-desc {
+  font-size: 26rpx;
+  opacity: 0.9;
+}
+
+.company-card {
+  margin: 20rpx 30rpx;
+  background: white;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.company-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15rpx;
+}
+
+.company-name {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.tracking-number {
+  font-size: 28rpx;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+
+.tracking-number .copy {
+  color: #1890ff;
+  font-size: 24rpx;
+  padding: 5rpx 15rpx;
+  background: #e6f7ff;
+  border-radius: 4rpx;
+}
+
+.shipping-time {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.timeline-card {
+  margin: 20rpx 30rpx;
+  background: white;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.timeline-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30rpx;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 30rpx;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 8rpx;
+  top: 10rpx;
+  bottom: 10rpx;
+  width: 2rpx;
+  background: #e8e8e8;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 40rpx;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -30rpx;
+  top: 5rpx;
+  width: 18rpx;
+  height: 18rpx;
+  border-radius: 50%;
+  background: #d9d9d9;
+  border: 3rpx solid white;
+}
+
+.timeline-item.active .timeline-dot {
+  background: #1890ff;
+  box-shadow: 0 0 0 4rpx rgba(24, 144, 255, 0.2);
+}
+
+.timeline-content {
+  padding-left: 10rpx;
+}
+
+.timeline-status {
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.timeline-item.active .timeline-status {
+  color: #1890ff;
+  font-weight: bold;
+}
+
+.timeline-time {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.empty-timeline {
+  padding: 60rpx 0;
+  text-align: center;
+}
+
+.empty-icon {
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+}
+
+.empty-text {
+  font-size: 28rpx;
+  color: #999;
+}

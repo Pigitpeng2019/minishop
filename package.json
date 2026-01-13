@@ -1,0 +1,39 @@
+{
+  "name": "minishop",
+  "version": "1.0.0",
+  "description": "电商小程序后端API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "start:all": "bash ./start-all.sh",
+    "update-ip": "node scripts/update-ip-address.js",
+    "gen-images": "node scripts/generate-colorful-images.js",
+    "gen-images:real": "node scripts/generate-product-images.js --real",
+    "gen-tab-icons": "node scripts/generate-tab-icons.js",
+    "fix-order-images": "node scripts/fix-order-images.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "wechat",
+    "miniprogram"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "canvas": "^3.2.0",
+    "dotenv": "^16.3.1",
+    "jsonwebtoken": "^9.0.2",
+    "koa": "^2.15.0",
+    "koa-bodyparser": "^4.4.1",
+    "koa-cors": "^0.0.16",
+    "koa-router": "^12.0.1",
+    "koa-static": "^5.0.0",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.6.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

@@ -1,0 +1,3031 @@
+
+> minishop@1.0.0 dev
+> nodemon src/index.js
+
+[33m[nodemon] 3.1.11[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 16:51:39 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 12:51:39 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ admin 用户已存在
+✅ 已修复 banners 图片 URL
+✅ 已修复 products 图片 URL
+密码登录请求: { username: 'admin', password: 'admin123' }
+✅ 找到用户: { id: 52, username: 'admin', nickname: '管理员' }
+用户密码字段: 已设置(32字符)
+密码验证详情:
+  输入密码: admin123
+  加密后: 1f8dbff35e273808be1b121a2f450066
+  数据库存储: 1f8dbff35e273808be1b121a2f450066
+  是否匹配: true
+✅ 密码验证成功
+POST /api/auth/password-login - 200 - 4ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGc[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:11:48 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:11:52 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:12:02 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:12:02 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ admin 用户已存在
+✅ 已修复 banners 图片 URL
+✅ 已修复 products 图片 URL
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:13:16 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:13:20 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:14:48 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:17:02 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:17:06 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:17:12 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:19:16 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:19:16 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:19:21 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:19:39 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:19:39 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+HEAD /uploads/products/product-1.png - 200 - 2ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:19:58 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:19:58 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:19:59 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:20:08 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:20:08 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:20:29 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:20:29 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ admin 用户已存在
+✅ 已修复 banners 图片 URL
+✅ 已修复 products 图片 URL
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:20:57 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:21:03 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:21:13 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:24:00 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:27:52 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:27:54 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:27:54 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ admin 用户已存在
+✅ 已修复 banners 图片 URL
+✅ 已修复 products 图片 URL
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 5ms
+GET /uploads/products/product-2.png - 200 - 1ms
+GET /uploads/products/product-4.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 4ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/admin/refunds?page=1&pageSize=10&keyword=&status= - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/admin/users?page=1&pageSize=10&keyword= - 200 - 2ms
+GET /images/default-avatar.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/admin/coupons - 200 - 4ms
+GET /api/home/banner - 200 - 3ms
+GET /images/default-avatar.png - 200 - 1ms
+GET /images/banner1.png - 200 - 0ms
+GET /images/banner2.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/admin/categories/tree - 200 - 3ms
+GET /api/admin/categories?page=1&pageSize=10&keyword=&status= - 200 - 7ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/admin/shipping-templates - 200 - 2ms
+GET /api/home/categories - 200 - 1ms
+GET /api/products?page=1&pageSize=10&all=true - 200 - 2ms
+GET /uploads/products/product-20.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /uploads/products/product-36.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-30.png - 200 - 0ms
+GET /uploads/products/product-29.png - 200 - 1ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /api/home/banner - 200 - 1ms
+GET /images/banner1.png - 200 - 0ms
+GET /images/banner2.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/admin/categories/tree - 200 - 1ms
+GET /api/admin/categories?page=1&pageSize=10&keyword=&status= - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/admin/shipping-templates - 200 - 2ms
+GET /api/home/categories - 200 - 1ms
+GET /api/products?page=1&pageSize=10&all=true - 200 - 3ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 1ms
+GET /uploads/products/product-30.png - 200 - 1ms
+GET /uploads/products/product-29.png - 200 - 1ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/admin/statistics/sales-trend?days=7 - 200 - 4ms
+GET /api/admin/statistics/order-status - 200 - 5ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/admin/statistics/product-ranking?limit=10 - 200 - 4ms
+GET /api/admin/statistics/user-ranking?limit=10 - 200 - 5ms
+GET /api/admin/statistics/overview - 200 - 12ms
+GET /uploads/products/product-1.png - 200 - 1ms
+GET /uploads/products/product-3.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 0ms
+GET /uploads/products/product-2.png - 200 - 0ms
+GET /uploads/products/product-5.png - 200 - 0ms
+GET /uploads/products/product-4.png - 200 - 0ms
+GET /uploads/products/product-6.png - 200 - 1ms
+GET /uploads/products/product-19.png - 200 - 1ms
+GET /uploads/products/product-8.png - 200 - 1ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /api/home/banner - 200 - 2ms
+GET /api/home/categories - 200 - 2ms
+GET /api/products?pageSize=8 - 200 - 4ms
+GET /images/banner1.png - 200 - 0ms
+GET /images/banner2.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /uploads/products/product-36.png - 200 - 1ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 1ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 1ms
+GET /api/home/categories - 200 - 1ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 3ms
+GET /uploads/products/product-19.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-21.png - 200 - 1ms
+GET /uploads/products/product-22.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 1ms
+GET /api/home/banner - 200 - 1ms
+GET /api/home/categories - 200 - 2ms
+GET /api/products?pageSize=8 - 200 - 2ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/banner2.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-36.png - 200 - 1ms
+GET /uploads/products/product-31.png - 200 - 1ms
+GET /uploads/products/product-32.png - 200 - 0ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:29:54 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:29:54 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:30:02 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:31:58 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:31:58 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+GET /api/home/banner - 200 - 6ms
+GET /api/home/categories - 200 - 7ms
+GET /api/products?pageSize=8 - 200 - 5ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/banner2.png - 200 - 1ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /images/banner1.png - 200 - 0ms
+GET /images/banner2.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /api/products/32 - 200 - 5ms
+GET /api/products/31 - 200 - 3ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /api/products/32 - 200 - 2ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /api/home/banner - 200 - 2ms
+GET /api/home/categories - 200 - 3ms
+GET /api/products?pageSize=8 - 200 - 3ms
+GET /images/banner1.png - 200 - 0ms
+GET /images/banner2.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 1ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 1ms
+GET /uploads/products/product-31.png - 200 - 1ms
+GET /api/products/32 - 200 - 4ms
+GET /uploads/products/product-32.png - 200 - 0ms
+密码登录请求: { username: 'admin', password: 'admin123' }
+✅ 找到用户: { id: 52, username: 'admin', nickname: '管理员' }
+用户密码字段: 已设置(32字符)
+密码验证详情:
+  输入密码: admin123
+  加密后: 1f8dbff35e273808be1b121a2f450066
+  数据库存储: 1f8dbff35e273808be1b121a2f450066
+  是否匹配: true
+✅ 密码验证成功
+POST /api/auth/password-login - 200 - 7ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 4ms
+GET /uploads/products/product-2.png - 200 - 0ms
+GET /uploads/products/product-4.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 0ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:34:36 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:34:52 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:35:21 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:38:09 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:38:14 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:38:14 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 5ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+查询订单SQL: SELECT * FROM orders WHERE user_id = ? ORDER BY created_at DESC LIMIT ? OFFSET ?
+查询参数: [ 52, 10, 0 ]
+GET /api/orders - 200 - 5ms
+GET /uploads/products/6.png - 200 - 1ms
+GET /uploads/products/1.png - 200 - 1ms
+GET /api/home/banner - 200 - 2ms
+GET /api/home/categories - 200 - 3ms
+GET /api/products?pageSize=8 - 200 - 3ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/banner2.png - 200 - 2ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-34.png - 200 - 1ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+密码登录请求: { username: 'admin', password: 'admin123' }
+✅ 找到用户: { id: 52, username: 'admin', nickname: '管理员' }
+用户密码字段: 已设置(32字符)
+密码验证详情:
+  输入密码: admin123
+  加密后: 1f8dbff35e273808be1b121a2f450066
+  数据库存储: 1f8dbff35e273808be1b121a2f450066
+  是否匹配: true
+✅ 密码验证成功
+POST /api/auth/password-login - 200 - 5ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+GET /images/default-avatar.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+查询订单SQL: SELECT * FROM orders WHERE user_id = ? ORDER BY created_at DESC LIMIT ? OFFSET ?
+查询参数: [ 52, 10, 0 ]
+GET /api/orders - 200 - 10ms
+GET /uploads/products/6.png - 200 - 2ms
+GET /uploads/products/1.png - 200 - 1ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:51:11 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (n⏰ 时间: 1/11/2026, 1:51:11 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+认证中间件 - Authorizat[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:52:10 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:52:10 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:52:22 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:53:49 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:55:34 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:55:34 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:55:36 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:55:37 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:55:37 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+GET /api/home/banner - 200 - 4ms
+GET /api/home/categories - 200 - 5ms
+GET /api/products?pageSize=8 - 200 - 4ms
+GET /images/banner1.png - 200 - 2ms
+GET /images/banner2.png - 200 - 2ms
+GET /images/default-avatar.png - 200 - 3ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /uploads/products/product-36.png - 200 - 1ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 2ms
+GET /uploads/products/product-32.png - 200 - 1ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /api/home/categories - 200 - 2ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 4ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:58:27 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:58:27 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ admin 用户已存在
+✅ 已修复 banners 图片 URL
+✅ 已修复 products 图片 URL
+GET /api/home/categories - 200 - 3ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 4ms
+GET /uploads/products/product-19.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 1ms
+GET /uploads/products/product-21.png - 200 - 0ms
+GET /uploads/products/product-22.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 0ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:58:30 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:58:32 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:58:32 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+GET /api/home/categories - 200 - 4ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 3ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:59:06 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:59:30 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 17:59:56 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 1:59:56 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+GET /api/home/banner - 200 - 4ms
+GET /api/home/categories - 200 - 4ms
+GET /api/products?pageSize=8 - 200 - 4ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/default-avatar.png - 200 - 1ms
+GET /images/banner2.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 0ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:00:00 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:00:29 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 2:00:29 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ admin 用户已存在
+✅ 已修复 banners 图片 URL
+✅ 已修复 products 图片 URL
+GET /api/home/banner - 200 - 3ms
+GET /api/home/categories - 200 - 3ms
+GET /api/products?pageSize=8 - 200 - 3ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/banner2.png - 200 - 1ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 1ms
+GET /uploads/products/product-31.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 1ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:00:37 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:01:12 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 2:01:12 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+GET /api/home/banner - 200 - 3ms
+GET /api/home/categories - 200 - 3ms
+GET /api/products?pageSize=8 - 200 - 3ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/banner2.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 1ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 1ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /api/home/banner - 200 - 1ms
+GET /api/home/categories - 200 - 3ms
+GET /api/products?pageSize=8 - 200 - 5ms
+GET /images/banner1.png - 200 - 0ms
+GET /images/banner2.png - 200 - 1ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 1ms
+GET /uploads/products/product-34.png - 200 - 1ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 2ms
+GET /uploads/products/product-20.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 0ms
+GET /api/home/categories - 200 - 1ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-19.png - 200 - 1ms
+GET /uploads/products/product-21.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-22.png - 200 - 1ms
+GET /uploads/products/product-10.png - 200 - 0ms
+密码登录请求: { username: 'admin', password: 'admin123' }
+✅ 找到用户: { id: 52, username: 'admin', nickname: '管理员' }
+用户密码字段: 已设置(32字符)
+密码验证详情:
+  输入密码: admin123
+  加密后: 1f8dbff35e273808be1b121a2f450066
+  数据库存储: 1f8dbff35e273808be1b121a2f450066
+  是否匹配: true
+✅ 密码验证成功
+POST /api/auth/password-login - 200 - 8ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 3ms
+GET /uploads/products/product-2.png - 200 - 1ms
+GET /uploads/products/product-4.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 3ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 4ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:03:19 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to coSat, 10 Jan 2026 18:03:19 GMT koa deprecated Support for generators will be removed in v3. See the do🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:03:54 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 2:03:54 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ admin 用户已存在
+✅ 已修复 banners 图片 URL
+✅ 已修复 products 图片 URL
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 5ms
+GET /api/home/banner - 200 - 4ms
+GET /api/home/categories - 200 - 2ms
+GET /api/products?pageSize=8 - 200 - 3ms
+GET /images/banner1.png - 200 - 2ms
+GET /images/banner2.png - 200 - 2ms
+GET /images/default-avatar.png - 200 - 3ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 1ms
+GET /api/home/categories - 200 - 1ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 3ms
+GET /uploa[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:05:08 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+(node:45251) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 exit listeners added to [Bus]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+Sat, 10 Jan 2026 18:07:04 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 2:07:04 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 5ms
+GET /api/home/banner - 200 - 2ms
+GET /api/home/categories - 200 - 1ms
+GET /api/products?pageSize=8 - 200 - 2ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/banner2.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 1ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 1ms
+GET /uploads/products/product-31.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /uploads/products/product-36.png - 200 - 0ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:07:07 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:07:10 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:07:11 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:23:56 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:36:55 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 2:36:55 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 4ms
+GET /api/home/banner - 200 - 3ms
+GET /api/home/categories - 200 - 3ms
+GET /api/products?pageSize=8 - 200 - 2ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/banner2.png - 200 - 2ms
+GET /images/default-avatar.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 1ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /uploads/products/product-36.png - 200 - 1ms
+GET /uploads/products/product-34.png - 200 - 1ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /api/home/categories - 200 - 2ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 4ms
+GET /uploads/products/product-19.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-21.png - 200 - 0ms
+GET /uploads/products/product-22.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 7ms
+GET /uploads/products/product-2.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+GET /images/default-avatar.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/coupons - 200 - 5ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/coupons/available - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 4ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+查询订单SQL: SELECT * FROM orders WHERE user_id = ? AND status = ? ORDER BY created_at DESC LIMIT ? OFFSET ?
+查询参数: [ 52, 1, 10, 0 ]
+GET /api/orders?status=1 - 200 - 8ms
+GET /uploads/products/product-1.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+查询订单SQL: SELECT * FROM orders WHERE user_id = ? AND status = ? ORDER BY created_at DESC LIMIT ? OFFSET ?
+查询参数: [ 52, 2, 10, 0 ]
+GET /api/orders?status=2 - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+查询订单SQL: SELECT * FROM orders WHERE user_id = ? AND status = ? ORDER BY created_at DESC LIMIT ? OFFSET ?
+查询参数: [ 52, 2, 10, 0 ]
+GET /api/orders?status=2 - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 1ms
+GET /uploads/products/product-2.png - 200 - 1ms
+GET /api/products?categoryId=3&pageSize=100 - 200 - 3ms
+GET /uploads/products/product-23.png - 200 - 0ms
+GET /uploads/products/product-8.png - 200 - 1ms
+GET /uploads/products/product-24.png - 200 - 0ms
+GET /uploads/products/product-25.png - 200 - 0ms
+GET /uploads/products/product-26.png - 200 - 0ms
+GET /uploads/products/product-9.png - 200 - 1ms
+GET /api/products?categoryId=4&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-27.png - 200 - 0ms
+GET /uploads/products/product-28.png - 200 - 1ms
+GET /uploads/products/product-29.png - 200 - 0ms
+GET /uploads/products/product-30.png - 200 - 0ms
+GET /uploads/products/product-1.png - 200 - 1ms
+GET /uploads/products/product-2.png - 200 - 0ms
+GET /uploads/products/product-3.png - 200 - 1ms
+GET /api/products?categoryId=5&pageSize=100 - 200 - 3ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-4.png - 200 - 0ms
+GET /uploads/products/product-5.png - 200 - 1ms
+GET /api/products?categoryId=6&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-38.png - 200 - 1ms
+GET /uploads/products/product-6.png - 200 - 1ms
+GET /uploads/products/product-7.png - 200 - 0ms
+GET /api/products?categoryId=2&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-11.png - 200 - 0ms
+GET /uploads/products/product-12.png - 200 - 1ms
+GET /uploads/products/product-13.png - 200 - 1ms
+GET /uploads/products/product-14.png - 200 - 2ms
+GET /uploads/products/product-15.png - 200 - 1ms
+GET /uploads/products/product-16.png - 200 - 1ms
+GET /uploads/products/product-17.png - 200 - 0ms
+GET /uploads/products/product-18.png - 200 - 1ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 3ms
+GET /uploads/products/product-19.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-21.png - 200 - 0ms
+GET /uploads/products/product-22.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 1ms
+GET /api/products?categoryId=2&pageSize=100 - 200 - 2ms
+GET /api/home/banner - 200 - 2ms
+GET /api/home/categories - 200 - 1ms
+GET /api/products?pageSize=8 - 200 - 3ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/banner2.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 2ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /uploads/products/product-32.png - 200 - 1ms
+GET /uploads/products/product-31.png - 200 - 1ms
+GET /uploads/products/product-36.png - 200 - 1ms
+密码登录请求: { username: 'admin', password: 'admin123' }
+✅ 找到用户: { id: 52, username: 'admin', nickname: '管理员' }
+用户密码字段: 已设置(32字符)
+密码验证详情:
+  输入密码: admin123
+  加密后: 1f8dbff35e273808be1b121a2f450066
+  数据库存储: 1f8dbff35e273808be1b121a2f450066
+  是否匹配: true
+✅ 密码验证成功
+POST /api/auth/password-log[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:34:55 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 3:34:55 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ admin 用户已存在
+✅ 已修复 banners 图片 URL
+✅ 已修复 products 图片 URL
+GET /api/products/34 - 200 - 4ms
+GET /api/home/banner - 200 - 4ms
+GET /api/home/categories - 200 - 5ms
+GET /api/products?pageSize=8 - 200 - 6ms
+GET /images/banner1.png - 200 - 2ms
+GET /images/banner2.png - 200 - 2ms
+GET /images/default-avatar.png - 200 - 2ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 1ms
+GET /uploads/products/product-34.png - 200 - 1ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 0ms
+密码登录请求: { username: 'admin', password: 'admin123' }
+✅ 找到用户: { id: 52, username: 'admin', nickname: '管理员' }
+用户密码字段: 已设置(32字符)
+密码验证详情:
+  输入密码: admin123
+  加密后: 1f8dbff35e273808be1b121a2f450066
+  数据库存储: 1f8dbff35e273808be1b121a2f450066
+  是否匹配: true
+✅ 密码验证成功
+POST /api/auth/password-login - 200 - 6ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 5ms
+GET /images/default-avatar.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 4ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 3ms
+GET /api/products/34 - 200 - 2ms
+GET /uploads/products/product-34.png - 200 - 1ms
+GET /api/products/33 - 200 - 2ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /api/products/32 - 200 - 2ms
+GET /api/products/32 - 200 - 2ms
+GET /uploads/products/product-32.png - 200 - 0ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:37:06 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:39:11 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 3:39:11 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ admin 用户已存在
+✅ 已修复 banners 图片 URL
+✅ 已修复 products 图片 URL
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 5ms
+GET /api/home/banner - 200 - 3ms
+GET /api/home/categories - 200 - 1ms
+GET /api/products?pageSize=8 - 200 - 3ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/banner2.png - 200 - 4ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /api/products/36 - 200 - 5ms
+GET /uploads/products/product-36.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+GET /images/default-avatar.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+GET /images/default-avatar.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/coupons - 200 - 3ms
+GET /api/coupons[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:46:08 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 3:46:08 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 4ms
+GET /api/home/banner - 200 - 3ms
+GET /api/home/categories - 200 - 2ms
+GET /api/products?pageSize=8 - 200 - 3ms
+GET /images/banner1.png - 200 - 5ms
+GET /images/banner2.png - 200 - 1ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 1ms
+GET /uploads/products/product-31.png - 200 - 1ms
+GET /uploads/products/product-36.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 3ms
+GET /images/default-avatar.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 1ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:47:04 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:47:04 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+n: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 1ms
+GET /api/products/31 - 200 - 2ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /api/products?categoryId=6&pageSize=100 - 200 - 4ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-38.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /uploads/products/product-6.png - 200 - 0ms
+GET /uploads/products/product-7.png - 200 - 1ms
+GET /api/products?categoryId=5&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-31.png - 200 - 1ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-4.png - 200 - 1ms
+GET /uploads/products/product-5.png - 200 - 1ms
+GET /api/products?categoryId=4&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-27.png - 200 - 0ms
+GET /uploads/products/product-28.png - 200 - 0ms
+GET /uploads/products/product-29.png - 200 - 0ms
+GET /uploads/products/product-30.png - 200 - 1ms
+GET /uploads/products/product-1.png - 200 - 0ms
+GET /uploads/products/product-2.png - 200 - 1ms
+GET /uploads/products/product-3.png - 200 - 0ms
+GET /api/products?categoryId=3&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-23.png - 200 - 1ms
+GET /uploads/products/product-24.png - 200 - 1ms
+GET /uploads/products/product-25.png - 200 - 1ms
+GET /uploads/products/product-26.png - 200 - 1ms
+GET /uploads/products/product-8.png - 200 - 1ms
+GET /uploads/products/product-9.png - 200 - 0ms
+GET /api/products?categoryId=2&pageSize=100 - 200 - 1ms
+GET /uploads/products/product-11.png - 200 - 1ms
+GET /uploads/products/product-12.png - 200 - 0ms
+GET /uploads/products/product-13.png - 200 - 0ms
+GET /uploads/products/product-14.png - 200 - 0ms
+GET /uploads/products/product-15.png - 200 - 0ms
+GET /uploads/products/product-16.png - 200 - 0ms
+GET /uploads/products/product-17.png - 200 - 0ms
+GET /uploads/products/product-18.png - 200 - 0ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 1ms
+GET /uploads/products/product-19.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-21.png - 200 - 0ms
+GET /uploads/products/product-22.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 0ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 18:36:55 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:34:55 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:37:06 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 3:37:06 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 5ms
+GET /api/home/banner - 200 - 4ms
+GET /api/home/categories - 200 - 2ms
+GET /api/products?pageSize=8 - 200 - 4ms
+GET /images/banner1.png - 200 - 2ms
+GET /images/banner2.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /api/products/36 - 200 - 14ms
+GET /uploads/products/product-36.png - 200 - 0ms
+GET /api/products/34 - 200 - 4ms
+GET /uploads/products/product-34.png - 200 - 1ms
+GET /api/products/31 - 200 - 5ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /api/home/categories - 200 - 2ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 3ms
+GET /uploads/products/product-19.png - 200 - 0ms
+GET /uploads/products/product-21.png - 200 - 0ms
+GET /uploads/products/product-22.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 1ms
+GET /uploads/products/product-10.png - 200 - 0ms
+GET /api/products?categoryId=5&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-4.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-5.png - 200 - 1ms
+GET /api/products/33 - 200 - 1ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /api/products?categoryId=2&pageSize=100 - 200 - 3ms
+GET /uploads/products/product-11.png - 200 - 0ms
+GET /uploads/products/product-12.png - 200 - 0ms
+GET /uploads/products/product-13.png - 200 - 0ms
+GET /uploads/products/product-14.png - 200 - 0ms
+GET /uploads/products/product-15.png - 200 - 1ms
+GET /uploads/products/product-16.png - 200 - 1ms
+GET /uploads/products/product-17.png - 200 - 1ms
+GET /uploads/products/product-18.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 3ms
+GET /uploads/products/product-2.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 2ms
+GET /uploads/products/product-2.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+GET /api/home/banner - 200 - 2ms
+GET /api/home/categories - 200 - 3ms
+GET /api/products?pageSize=8 - 200 - 5ms
+GET /images/banner1.png - 200 - 0ms
+GET /images/banner2.png - 200 - 1ms
+GET /uploads/products/product-35.png - 200 - 0ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 1ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /uploads/products/product-36.png - 200 - 0ms
+密码登录请求: { username: 'admin', password: 'admin123' }
+✅ 找到用户: { id: 52, username: 'admin', nickname: '管理员' }
+用户密码字段: 已设置(32字符)
+密码验证详情:
+  输入密码: admin123
+  加密后: 1f8dbff35e273808be1b121a2f450066
+  数据库存储: 1f8dbff35e273808be1b121a2f450066
+  是否匹配: true
+✅ 密码验证成功
+POST /api/auth/password-login - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+GET /images/default-avatar.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+GET /images/default-avatar.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/coupons - 200 - 3ms
+GET /api/coupons/available - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 3ms
+GET /api/home/categories - 200 - 1ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-19.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-21.png - 200 - 0ms
+GET /uploads/products/product-22.png - 200 - 1ms
+GET /uploads/products/product-10.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 2ms
+GET /uploads/products/product-2.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 1ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:39:11 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:46:08 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Application.listen (/Users/pengmaobo/Desktop/minishop/node_modules/koa/lib/application.js:88:19)
+    at Object.<anonymous> (/Users/pengmaobo/Desktop/minishop/src/index.js:88:5)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1892:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+
+Node.js v25.2.1
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/index.js`[39m
+Sat, 10 Jan 2026 19:47:04 GMT koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md at src/index.js:14:5
+🔎 静态资源根目录: /Users/pengmaobo/Desktop/minishop/public
+
+🚀 服务已启动
+📍 本地地址: http://localhost:3000
+📍 网络地址: http://192.168.0.6:3000
+⏰ 时间: 1/11/2026, 3:47:04 AM
+
+📱 小程序配置: 请在 miniprogram/app.js 中设置
+   serverUrl: 'http://192.168.0.6:3000/api'
+
+✅ 数据库连接成功
+✅ 已修复 banners 图片 URL
+✅ admin 用户已存在
+✅ 已修复 products 图片 URL
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 5ms
+GET /api/home/banner - 200 - 1ms
+GET /api/home/categories - 200 - 2ms
+GET /api/products?pageSize=8 - 200 - 2ms
+GET /images/banner1.png - 200 - 1ms
+GET /images/banner2.png - 200 - 0ms
+GET /images/default-avatar.png - 200 - 1ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-34.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-33.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-36.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+GET /images/default-avatar.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/addresses - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/coupons - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/coupons/available - 200 - 4ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 1ms
+GET /api/home/categories - 200 - 1ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-19.png - 200 - 1ms
+GET /uploads/products/product-20.png - 200 - 1ms
+GET /uploads/products/product-21.png - 200 - 0ms
+GET /uploads/products/product-22.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 0ms
+GET /api/products/21 - 200 - 3ms
+GET /uploads/products/product-21.png - 200 - 0ms
+GET /api/products?categoryId=5&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-31.png - 200 - 0ms
+GET /uploads/products/product-32.png - 200 - 1ms
+GET /uploads/products/product-33.png - 200 - 2ms
+GET /uploads/products/product-34.png - 200 - 2ms
+GET /uploads/products/product-4.png - 200 - 2ms
+GET /uploads/products/product-5.png - 200 - 1ms
+GET /api/products/37 - 200 - 2ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /api/products/32 - 200 - 2ms
+GET /uploads/products/product-32.png - 200 - 0ms
+GET /api/products?categoryId=6&pageSize=100 - 200 - 4ms
+GET /uploads/products/product-35.png - 200 - 1ms
+GET /uploads/products/product-36.png - 200 - 0ms
+GET /uploads/products/product-7.png - 200 - 0ms
+GET /uploads/products/product-37.png - 200 - 1ms
+GET /uploads/products/product-38.png - 200 - 0ms
+GET /uploads/products/product-6.png - 200 - 0ms
+GET /api/products/37 - 200 - 3ms
+GET /uploads/products/product-37.png - 200 - 0ms
+GET /api/products?categoryId=3&pageSize=100 - 200 - 2ms
+GET /uploads/products/product-23.png - 200 - 0ms
+GET /uploads/products/product-24.png - 200 - 0ms
+GET /uploads/products/product-25.png - 200 - 0ms
+GET /uploads/products/product-26.png - 200 - 0ms
+GET /uploads/products/product-8.png - 200 - 0ms
+GET /uploads/products/product-9.png - 200 - 1ms
+GET /api/products/23 - 200 - 5ms
+GET /uploads/products/product-23.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 3ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 2ms
+GET /api/products/32 - 200 - 2ms
+GET /uploads/products/product-32.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/admin/statistics/sales-trend?days=7 - 200 - 3ms
+GET /api/admin/statistics/order-status - 200 - 3ms
+GET /api/admin/statistics/user-ranking?limit=10 - 200 - 5ms
+GET /api/admin/statistics/overview - 200 - 7ms
+GET /api/admin/statistics/product-ranking?limit=10 - 200 - 7ms
+GET /images/default-avatar.png - 200 - 0ms
+GET /uploads/products/product-3.png - 200 - 0ms
+GET /uploads/products/product-19.png - 200 - 0ms
+GET /uploads/products/product-20.png - 200 - 0ms
+GET /uploads/products/product-6.png - 200 - 0ms
+GET /uploads/products/product-8.png - 200 - 0ms
+GET /uploads/products/product-1.png - 200 - 0ms
+GET /uploads/products/product-10.png - 200 - 0ms
+GET /uploads/products/product-2.png - 200 - 1ms
+GET /uploads/products/product-4.png - 200 - 1ms
+GET /uploads/products/product-5.png - 200 - 0ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 5ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/cart - 200 - 2ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+✅ 认证成功: { userId: 52, openid: 'test_openid_admin' }
+GET /api/user/info - 200 - 2ms
+GET /api/products/32 - 200 - 7ms
+GET /uploads/products/product-32.png - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+❌ 认证失败: token无效或已过期
+GET /api/user/info - 200 - 38ms
+GET /api/home/categories - 200 - 113ms
+GET /api/home/banner - 200 - 117ms
+GET /api/products?pageSize=8 - 200 - 117ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+❌ 认证失败: token无效或已过期
+GET /api/user/info - 200 - 1ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+❌ 认证失败: token无效或已过期
+GET /api/cart - 200 - 1ms
+GET /api/home/categories - 200 - 2ms
+GET /api/products?categoryId=1&pageSize=100 - 200 - 4ms
+认证中间件 - Authorization头: Bearer eyJhbGciOiJIU...
+验证token: eyJhbGciOiJIUzI1NiIs...
+❌ 认证失败: token无效或已过期
+GET /api/user/info - 200 - 0ms
+GET / - 200 - 0ms
